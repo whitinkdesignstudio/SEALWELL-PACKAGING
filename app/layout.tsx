@@ -85,6 +85,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+                <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ74D52S"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=document.querySelector('link[rel="canonical"]');if(!t){t=document.createElement('link');t.rel='canonical';document.head.appendChild(t);}var p=window.location.pathname;if(p.indexOf('13-mm-flip-off-seal')!==-1)p='/products/13-mm';if(p.indexOf('20-mm-flip-off-seal')!==-1)p='/products/20-mm';var h=(p===''||p==='/')?('https://www.sealwellpackaging.com/'):('https://www.sealwellpackaging.com'+p.replace(/\\/$/,''));t.setAttribute('href',h);}catch(e){}})();`,

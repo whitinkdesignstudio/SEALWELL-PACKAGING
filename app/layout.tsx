@@ -85,9 +85,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-                <script
+        <script
           async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ74D52S"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5VDJHQ8H"
         />
         <script
           dangerouslySetInnerHTML={{

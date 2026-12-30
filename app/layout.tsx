@@ -76,6 +76,9 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
     apple: "/icon.png",
   },
+  verification: {
+    google: "qLtiMA69uYaB68i3QGCM1iepMBbJT3M24ncvVVvIiyw",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
